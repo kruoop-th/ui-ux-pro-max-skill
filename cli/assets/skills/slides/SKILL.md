@@ -1,6 +1,6 @@
 ---
 name: slides
-description: Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
+description: "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. ภาษาไทย: ใช้เมื่อผู้ใช้สั่งเป็นไทย เช่น \"ทำสไลด์\", \"ทำพรีเซนต์\", \"ทำ Pitch Deck\", \"ทำสไลด์นำเสนอ\", \"ทำสไลด์พร้อมกราฟ\""
 argument-hint: "[topic] [slide-count]"
 metadata:
   author: claudekit
@@ -42,3 +42,7 @@ Script paths in this skill and its `references/` are relative to the directory t
 1. Parse subcommand from `$ARGUMENTS` (first word)
 2. Load corresponding `references/{subcommand}.md`
 3. Execute with remaining arguments
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai, asks for Thai output, or the interface will show Thai text, read [THAI.md](THAI.md) in this skill folder before producing output and follow its rules (Thai font fallbacks such as Noto Sans Thai / IBM Plex Sans Thai / Sarabun, `lang="th"`, line-height of at least 1.6, no `letter-spacing` on Thai text, and natural Thai copy). If THAI.md is missing, apply those rules anyway. Keep commands, code, file paths, skill names, token names, and style/palette names exactly as written above.

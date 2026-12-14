@@ -1,6 +1,6 @@
 ---
 name: ui-ux-pro-max
-description: "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks."
+description: "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks. ภาษาไทย: ใช้เมื่อผู้ใช้สั่งเป็นไทย เช่น \"ออกแบบหน้าเว็บ\", \"ออกแบบ UI\", \"ทำหน้า Landing\", \"ทำแดชบอร์ด\", \"เลือกสี\", \"เลือกฟอนต์\", \"ทำ Design System\", \"ปรับ UI ให้สวยขึ้น\", \"รีวิว UX\", \"ทำให้รองรับมือถือ\", \"ทำ Dark Mode\""
 ---
 
 # UI/UX Pro Max - Design Intelligence
@@ -243,3 +243,7 @@ Then synthesize the design system + detailed searches and implement.
 ## Before Delivering App UI
 
 Read `references/pro-rules.md` and run through its canonical Pre-Delivery Checklist (icon/visual-element discipline, interaction feedback, light/dark contrast, safe-area layout, and accessibility — scoped to native/mobile app UI such as iOS, Android, React Native, and Flutter). Also read `references/quick-reference.md` directly for the §1–§3 (CRITICAL + HIGH) final pass, or for full stack-agnostic rules on web and desktop UI.
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai, asks for Thai output, or the interface will show Thai text, read [THAI.md](THAI.md) in this skill folder before producing output and follow its rules (Thai font fallbacks such as Noto Sans Thai / IBM Plex Sans Thai / Sarabun, `lang="th"`, line-height of at least 1.6, no `letter-spacing` on Thai text, and natural Thai copy). If THAI.md is missing, apply those rules anyway. Keep commands, code, file paths, skill names, token names, and style/palette names exactly as written above.

@@ -1,6 +1,6 @@
 ---
 name: design-system
-description: Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.
+description: "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations. ภาษาไทย: ใช้เมื่อผู้ใช้สั่งเป็นไทย เช่น \"ทำ Design System\", \"สร้าง Design Token\", \"ตั้งค่าสีและฟอนต์ของระบบ\", \"ทำ CSS Variables\", \"กำหนดสเปกคอมโพเนนต์\", \"ทำธีม Tailwind\""
 argument-hint: "[component or token]"
 license: MIT
 metadata:
@@ -246,3 +246,7 @@ assets/designs/slides/claudekit-pitch-251223.html
 4. Use HSL format for opacity control
 5. Document every token's purpose
 6. **Slides must import design-tokens.css and use var() exclusively**
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai, asks for Thai output, or the interface will show Thai text, read [THAI.md](THAI.md) in this skill folder before producing output and follow its rules (Thai font fallbacks such as Noto Sans Thai / IBM Plex Sans Thai / Sarabun, `lang="th"`, line-height of at least 1.6, no `letter-spacing` on Thai text, and natural Thai copy). If THAI.md is missing, apply those rules anyway. Keep commands, code, file paths, skill names, token names, and style/palette names exactly as written above.

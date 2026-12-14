@@ -12,7 +12,7 @@
     {
       "name": "ui-ux-pro-max",
       "source": "./",
-      "description": "Professional UI/UX design intelligence for AI coding assistants. Includes searchable databases of styles, colors, typography, charts, and UX guidelines for React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, and Three.js.",
+      "description": "Thai-enhanced fork (Kruoop TH) of UI UX Pro Max design intelligence. Thai trigger phrases, THAI.md guides and Thai typography rules for all 7 skills. Upstream: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "version": "2.15.0",
       "author": {
         "name": "nextlevelbuilder"
@@ -31,5 +31,6 @@
       "category": "design",
       "strict": false
     }
-  ]
+  ],
+  "description": "Thai-enhanced fork of UI UX Pro Max (Kruoop TH). สกิลออกแบบ UI/UX ฉบับอัปเกรดภาษาไทย"
 }

@@ -123,3 +123,13 @@ Never push directly to `main`. Always:
 2. Commit changes
 3. Push branch: `git push -u origin <branch>`
 4. Create PR: `gh pr create`
+
+## Kruoop TH fork
+
+This branch is the Thai-enhanced fork published as `kruoop-th/ui-ux-pro-max-skill` (listing: https://kruoop.com/skills/ui-ux-pro-max-skill-thai). Upstream is `nextlevelbuilder/ui-ux-pro-max-skill` (MIT); keep `LICENSE` and the credit to NextLevelBuilder.
+
+- `README.md` is the Thai entry point; the upstream README lives in `README.en.md`.
+- Each of the 7 skills in `.claude/skills/` has a `THAI.md` (Thai guide, Thai example prompts, Thai design rules), a Thai trigger clause appended to its `description`, and a closing "Thai (Kruoop TH fork)" pointer section in `SKILL.md`.
+- The orchestrator `ui-ux-pro-max` is rendered from `src/ui-ux-pro-max/templates/`: its Thai clause is appended in every `platforms/*.json` description, and the pointer section is appended to `base/skill-content.md`. Run `npm --prefix cli run sync:assets` after editing `.claude/skills/` sub-skills or templates.
+- `scripts/validate-agent-guide.py` expects the Thai clause in the canonical description.
+- Never translate code, commands, paths, skill names, token names, or style/palette/font names.

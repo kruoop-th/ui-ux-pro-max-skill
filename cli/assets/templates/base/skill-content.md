@@ -460,3 +460,7 @@ Scope notice: This checklist is for App UI (iOS/Android/React Native/Flutter).
 - [ ] Auto-rotating content has pause/stop controls and stops on focus or reduced motion
 - [ ] Failed forms retain inline field errors; multi-error forms also focus a linked error summary after submit
 - [ ] Accessibility traits/roles/states (selected, disabled, expanded) are announced correctly
+
+## Thai (Kruoop TH fork)
+
+When the user writes in Thai, asks for Thai output, or the interface will show Thai text, read [THAI.md](THAI.md) in this skill folder before producing output and follow its rules (Thai font fallbacks such as Noto Sans Thai / IBM Plex Sans Thai / Sarabun, `lang="th"`, line-height of at least 1.6, no `letter-spacing` on Thai text, and natural Thai copy). If THAI.md is missing, apply those rules anyway. Keep commands, code, file paths, skill names, token names, and style/palette names exactly as written above.

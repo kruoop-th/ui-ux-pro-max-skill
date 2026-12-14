@@ -74,6 +74,8 @@ def expected_description():
         f"{row_count('ux-guidelines.csv')} UX guidelines, {row_count('icons.csv')} icons, "
         f"{row_count('motion.csv')} GSAP presets, {row_count('charts.csv')} chart types, "
         f"and {len(stack_names())} stacks."
+        # Kruoop TH fork: Thai trigger phrases appended to the activation description.
+        " " + 'ภาษาไทย: ใช้เมื่อผู้ใช้สั่งเป็นไทย เช่น "ออกแบบหน้าเว็บ", "ออกแบบ UI", "ทำหน้า Landing", "ทำแดชบอร์ด", "เลือกสี", "เลือกฟอนต์", "ทำ Design System", "ปรับ UI ให้สวยขึ้น", "รีวิว UX", "ทำให้รองรับมือถือ", "ทำ Dark Mode"'
     )
 
 
@@ -129,7 +131,8 @@ def validate():
         errors.append(f"product/palette/reasoning counts differ: {product_counts}")
     description = expected_description()
     claude_text = CLAUDE_GUIDE.read_text(encoding="utf-8")
-    if description not in claude_text:
+    # Kruoop TH fork: the description is a quoted YAML scalar, so inner quotes are escaped.
+    if description not in claude_text and description.replace('"', chr(92) + '"') not in claude_text:
         errors.append("claude: frontmatter description/counts differ from canonical metadata")
     styles = style_counts()
     guide_claims = (
